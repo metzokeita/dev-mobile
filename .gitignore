@@ -1,0 +1,8 @@
+platforms/
+plugins/
+node_modules/
+.gradle/
+build/
+*.apk
+.DS_Store
+Thumbs.db
